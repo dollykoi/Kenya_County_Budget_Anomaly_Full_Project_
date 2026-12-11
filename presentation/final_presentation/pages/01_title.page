@@ -1,0 +1,162 @@
+pageType: cover
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: shape_1
+  elementType: shape
+  bounds:
+  - 48
+  - 42
+  - 68
+  - 5
+  shapeName: rect
+  fill:
+    type: solid
+    color: $mint
+- elementId: text_2
+  elementType: text
+  bounds:
+  - 48
+  - 62
+  - 610
+  - 18
+  content:
+    text: KENYAN COUNTY BUDGET IMPLEMENTATION REVIEW
+    style: $label
+    color: $muted
+    wrap: false
+- elementId: text_3
+  elementType: text
+  bounds:
+  - 48
+  - 92
+  - 610
+  - 18
+  content:
+    text: PUBLIC FINANCE AND MACHINE LEARNING
+    style: $label
+    color: $muted
+    wrap: false
+- elementId: text_4
+  elementType: text
+  bounds:
+  - 48
+  - 132
+  - 560
+  - 190
+  content:
+    text: Unsupervised Anomaly Detection in Kenyan County Government Budget Expenditure Using Machine Learning
+    fontSize: 32
+    color: $text
+    bold: true
+    lineHeight: 1.08
+    fontFamily: Space Grotesk
+- elementId: text_5
+  elementType: text
+  bounds:
+  - 48
+  - 334
+  - 540
+  - 42
+  content:
+    text: Final research project presentation
+    fontSize: 19
+    color: $cyan
+    bold: true
+    fontFamily: Space Grotesk
+- elementId: line_6
+  elementType: line
+  bounds:
+  - 48
+  - 398
+  - 540
+  - 1
+  viewBox:
+  - 540
+  - 1
+  points: 0,0.5 540,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_7
+  elementType: text
+  bounds:
+  - 48
+  - 418
+  - 520
+  - 26
+  content:
+    text: 'Claire Wangui Mwarari'
+    fontSize: 16
+    color: $text
+    bold: true
+- elementId: text_8
+  elementType: text
+  bounds:
+  - 48
+  - 449
+  - 520
+  - 22
+  content:
+    text: 'BSc Data Science and Analytics  |  Summer 2026'
+    fontSize: 13.5
+    color: $muted
+- elementId: text_9
+  elementType: text
+  bounds:
+  - 48
+  - 482
+  - 520
+  - 18
+  content:
+    text: Public county budget implementation review
+    fontSize: 11.5
+    color: $muted
+- elementId: line_10
+  elementType: line
+  bounds:
+  - 638
+  - 62
+  - 1
+  - 390
+  viewBox:
+  - 1
+  - 390
+  points: 0.5,0 0.5,390
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: image_11
+  elementType: image
+  bounds:
+  - 652
+  - 82
+  - 274
+  - 330
+  src: media/kenya_consensus_map.png
+  fit:
+    mode: contain
+- elementId: text_12
+  elementType: text
+  bounds:
+  - 672
+  - 426
+  - 236
+  - 40
+  content:
+    text: '47 counties
+
+      3 reporting periods
+
+      4 unsupervised models'
+    fontSize: 13.5
+    color: $muted
+    align:
+    - center
+    - top
+    lineHeight: 1.35

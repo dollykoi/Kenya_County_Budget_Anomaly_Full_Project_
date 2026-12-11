@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Local data and regenerated outputs
+ocob_full_project/
+full_project_outputs/
+*.pdf
+!docs/**/*.pdf
+
+# Streamlit and runtime files
+.streamlit/secrets.toml
+*.log
+*.pid
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build and archive artefacts
+dist/
+build/
+*.egg-info/
+*.zip
+!app/downloads/Full_Project_Results.zip
+
+# Temporary files
+*.tmp
+*.temp
+*~

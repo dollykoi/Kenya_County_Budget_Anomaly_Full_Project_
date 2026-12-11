@@ -1,0 +1,379 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: text_1
+  elementType: text
+  bounds:
+  - 48
+  - 22
+  - 700
+  - 16
+  content:
+    text: INTRODUCTION
+    style: $label
+    wrap: false
+- elementId: line_2
+  elementType: line
+  bounds:
+  - 48
+  - 48
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_3
+  elementType: text
+  bounds:
+  - 48
+  - 62
+  - 860
+  - 48
+  content:
+    text: 'Background: oversight needs scalable comparison'
+    style: $title
+- elementId: text_4
+  elementType: text
+  bounds:
+  - 48
+  - 111
+  - 850
+  - 30
+  content:
+    text: County budgets affect essential services, while oversight evidence remains embedded in lengthy reports.
+    style: $subtitle
+- elementId: line_5
+  elementType: line
+  bounds:
+  - 48
+  - 503
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_6
+  elementType: text
+  bounds:
+  - 48
+  - 512
+  - 650
+  - 12
+  content:
+    text: CLAIRE WANGUI MWARARI  |  BSC DATA SCIENCE AND ANALYTICS
+    style: $footer
+    wrap: false
+- elementId: text_7
+  elementType: text
+  bounds:
+  - 862
+  - 511
+  - 50
+  - 13
+  content:
+    text: '03'
+    style: $footer
+    align:
+    - right
+    - top
+    wrap: false
+- elementId: text_8
+  elementType: text
+  bounds:
+  - 48
+  - 151
+  - 38
+  - 24
+  content:
+    text: '01'
+    style: $label
+    color: $mint
+    wrap: false
+- elementId: text_9
+  elementType: text
+  bounds:
+  - 92
+  - 151
+  - 516
+  - 26
+  content:
+    text: Public oversight mandate
+    fontSize: 17
+    color: $text
+    bold: true
+    fontFamily: Space Grotesk
+- elementId: text_10
+  elementType: text
+  bounds:
+  - 92
+  - 179
+  - 516
+  - 56
+  content:
+    text: Article 228 assigns the Controller of Budget responsibility for overseeing budget implementation and reporting regularly to Parliament.
+    style: $body
+    fontSize: 14.5
+    color: $muted
+    lineHeight: 1.3
+- elementId: line_11
+  elementType: line
+  bounds:
+  - 48
+  - 242
+  - 560
+  - 1
+  viewBox:
+  - 560
+  - 1
+  points: 0,0.5 560,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_12
+  elementType: text
+  bounds:
+  - 48
+  - 257
+  - 38
+  - 24
+  content:
+    text: '02'
+    style: $label
+    color: $mint
+    wrap: false
+- elementId: text_13
+  elementType: text
+  bounds:
+  - 92
+  - 257
+  - 516
+  - 26
+  content:
+    text: Large documentary workload
+    fontSize: 17
+    color: $text
+    bold: true
+    fontFamily: Space Grotesk
+- elementId: text_14
+  elementType: text
+  bounds:
+  - 92
+  - 285
+  - 516
+  - 56
+  content:
+    text: Approved budgets, expenditure, revenue, arrears, and absorption are published across detailed PDF tables and narrative sections.
+    style: $body
+    fontSize: 14.5
+    color: $muted
+    lineHeight: 1.3
+- elementId: line_15
+  elementType: line
+  bounds:
+  - 48
+  - 348
+  - 560
+  - 1
+  viewBox:
+  - 560
+  - 1
+  points: 0,0.5 560,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_16
+  elementType: text
+  bounds:
+  - 48
+  - 363
+  - 38
+  - 24
+  content:
+    text: '03'
+    style: $label
+    color: $mint
+    wrap: false
+- elementId: text_17
+  elementType: text
+  bounds:
+  - 92
+  - 363
+  - 516
+  - 26
+  content:
+    text: Multivariate fiscal patterns
+    fontSize: 17
+    color: $text
+    bold: true
+    fontFamily: Space Grotesk
+- elementId: text_18
+  elementType: text
+  bounds:
+  - 92
+  - 391
+  - 516
+  - 56
+  content:
+    text: Low development expenditure, high arrears, unusual revenue performance, and expenditure composition can interact in ways that single-indicator rankings miss.
+    style: $body
+    fontSize: 14.5
+    color: $muted
+    lineHeight: 1.3
+- elementId: shape_19
+  elementType: shape
+  bounds:
+  - 650
+  - 155
+  - 262
+  - 274
+  shapeName: rect
+  fill:
+    type: solid
+    color: $panel
+- elementId: icon_20
+  elementType: icon
+  bounds:
+  - 676
+  - 180
+  - 34
+  - 34
+  iconName: fas:file-lines
+  fill:
+    type: solid
+    color: $cyan
+- elementId: text_21
+  elementType: text
+  bounds:
+  - 726
+  - 177
+  - 150
+  - 32
+  content:
+    text: Official reports
+    fontSize: 17
+    bold: true
+    fontFamily: Space Grotesk
+- elementId: line_22
+  elementType: line
+  bounds:
+  - 692
+  - 233
+  - 160
+  - 1
+  viewBox:
+  - 160
+  - 1
+  points: 0,0.5 160,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+  arrow:
+  - null
+  - arrow
+- elementId: icon_23
+  elementType: icon
+  bounds:
+  - 676
+  - 253
+  - 34
+  - 34
+  iconName: fas:magnifying-glass-chart
+  fill:
+    type: solid
+    color: $mint
+- elementId: text_24
+  elementType: text
+  bounds:
+  - 726
+  - 250
+  - 160
+  - 34
+  content:
+    text: Consistent screening
+    fontSize: 17
+    bold: true
+    fontFamily: Space Grotesk
+- elementId: line_25
+  elementType: line
+  bounds:
+  - 692
+  - 309
+  - 160
+  - 1
+  viewBox:
+  - 160
+  - 1
+  points: 0,0.5 160,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+  arrow:
+  - null
+  - arrow
+- elementId: icon_26
+  elementType: icon
+  bounds:
+  - 676
+  - 329
+  - 34
+  - 34
+  iconName: fas:clipboard-check
+  fill:
+    type: solid
+    color: $amber
+- elementId: text_27
+  elementType: text
+  bounds:
+  - 726
+  - 326
+  - 160
+  - 58
+  content:
+    text: Contextual professional review
+    fontSize: 17
+    bold: true
+    fontFamily: Space Grotesk
+- elementId: text_28
+  elementType: text
+  bounds:
+  - 650
+  - 445
+  - 262
+  - 34
+  content:
+    text: Computation allocates attention. It does not replace audit or administrative judgement.
+    style: $small
+    fontSize: 12.5
+    color: $muted
+- elementId: text_29
+  elementType: text
+  bounds:
+  - 48
+  - 482
+  - 864
+  - 18
+  content:
+    text: 'Sources: Constitution of Kenya, 2010, Article 228; Office of the Controller of Budget reports.'
+    style: $source

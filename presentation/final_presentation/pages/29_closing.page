@@ -1,0 +1,139 @@
+pageType: final
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: shape_1
+  elementType: shape
+  bounds:
+  - 48
+  - 44
+  - 68
+  - 5
+  shapeName: rect
+  fill:
+    type: solid
+    color: $mint
+- elementId: text_2
+  elementType: text
+  bounds:
+  - 48
+  - 76
+  - 520
+  - 22
+  content:
+    text: UNSUPERVISED ANOMALY DETECTION IN KENYAN COUNTY BUDGETS
+    style: $label
+    color: $muted
+- elementId: text_3
+  elementType: text
+  bounds:
+  - 48
+  - 130
+  - 500
+  - 86
+  content:
+    text: Questions and discussion
+    fontSize: 43
+    color: $text
+    bold: true
+    lineHeight: 1.05
+    fontFamily: Space Grotesk
+- elementId: text_4
+  elementType: text
+  bounds:
+  - 48
+  - 243
+  - 500
+  - 86
+  content:
+    text: The study delivers a reproducible screening system, a comparative evaluation, and an interactive dashboard for professional county fiscal review.
+    fontSize: 20
+    color: $cyan
+    lineHeight: 1.25
+    fontFamily: Space Grotesk
+- elementId: line_5
+  elementType: line
+  bounds:
+  - 48
+  - 367
+  - 500
+  - 1
+  viewBox:
+  - 500
+  - 1
+  points: 0,0.5 500,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_6
+  elementType: text
+  bounds:
+  - 48
+  - 393
+  - 500
+  - 56
+  content:
+    text: Statistical flags identify unusual reported profiles. They do not prove irregular expenditure, fraud, or wrongdoing.
+    fontSize: 16
+    color: $mint
+    bold: true
+    lineHeight: 1.3
+- elementId: text_7
+  elementType: text
+  bounds:
+  - 48
+  - 474
+  - 500
+  - 22
+  content:
+    text: 'Claire Wangui Mwarari'
+    fontSize: 12.5
+    color: $muted
+- elementId: line_8
+  elementType: line
+  bounds:
+  - 620
+  - 60
+  - 1
+  - 400
+  viewBox:
+  - 1
+  - 400
+  points: 0.5,0 0.5,400
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: image_9
+  elementType: image
+  bounds:
+  - 650
+  - 72
+  - 250
+  - 330
+  src: media/kenya_consensus_map.png
+  fit:
+    mode: contain
+- elementId: text_10
+  elementType: text
+  bounds:
+  - 650
+  - 420
+  - 250
+  - 44
+  content:
+    text: '47 counties
+
+      141 observations
+
+      4 unsupervised models'
+    fontSize: 13
+    color: $muted
+    align:
+    - center
+    - top
+    lineHeight: 1.35

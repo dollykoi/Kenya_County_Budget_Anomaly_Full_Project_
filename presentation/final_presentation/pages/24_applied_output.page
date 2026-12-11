@@ -1,0 +1,329 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: text_1
+  elementType: text
+  bounds:
+  - 48
+  - 22
+  - 700
+  - 16
+  content:
+    text: APPLIED OUTPUT
+    style: $label
+    wrap: false
+- elementId: line_2
+  elementType: line
+  bounds:
+  - 48
+  - 48
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_3
+  elementType: text
+  bounds:
+  - 48
+  - 62
+  - 860
+  - 48
+  content:
+    text: 'Applied output: a standalone project dashboard'
+    style: $title
+- elementId: text_4
+  elementType: text
+  bounds:
+  - 48
+  - 111
+  - 850
+  - 30
+  content:
+    text: The dashboard presents the full study, not only a table of model predictions.
+    style: $subtitle
+- elementId: line_5
+  elementType: line
+  bounds:
+  - 48
+  - 503
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_6
+  elementType: text
+  bounds:
+  - 48
+  - 512
+  - 650
+  - 12
+  content:
+    text: CLAIRE WANGUI MWARARI  |  BSC DATA SCIENCE AND ANALYTICS
+    style: $footer
+    wrap: false
+- elementId: text_7
+  elementType: text
+  bounds:
+  - 862
+  - 511
+  - 50
+  - 13
+  content:
+    text: '24'
+    style: $footer
+    align:
+    - right
+    - top
+    wrap: false
+- elementId: image_8
+  elementType: image
+  bounds:
+  - 48
+  - 151
+  - 590
+  - 319
+  src: media/dashboard_overview.png
+  fit:
+    mode: cover
+  border:
+    style: solid
+    width: 1
+    color: $border
+  crop:
+    left: 0
+    right: 0
+    top: 0
+    bottom: 0
+- elementId: text_9
+  elementType: text
+  bounds:
+  - 672
+  - 151
+  - 240
+  - 22
+  content:
+    text: SEVEN CONNECTED SECTIONS
+    style: $label
+- elementId: text_10
+  elementType: text
+  bounds:
+  - 672
+  - 187
+  - 26
+  - 20
+  content:
+    text: '01'
+    style: $label
+    fontSize: 8.5
+    color: $mint
+- elementId: text_11
+  elementType: text
+  bounds:
+  - 704
+  - 187
+  - 208
+  - 24
+  content:
+    text: Project overview
+    style: $body
+    fontSize: 12.8
+    color: $text
+- elementId: text_12
+  elementType: text
+  bounds:
+  - 672
+  - 221
+  - 26
+  - 20
+  content:
+    text: '02'
+    style: $label
+    fontSize: 8.5
+    color: $mint
+- elementId: text_13
+  elementType: text
+  bounds:
+  - 704
+  - 221
+  - 208
+  - 24
+  content:
+    text: Explore counties and map
+    style: $body
+    fontSize: 12.8
+    color: $text
+- elementId: text_14
+  elementType: text
+  bounds:
+  - 672
+  - 255
+  - 26
+  - 20
+  content:
+    text: '03'
+    style: $label
+    fontSize: 8.5
+    color: $mint
+- elementId: text_15
+  elementType: text
+  bounds:
+  - 704
+  - 255
+  - 208
+  - 24
+  content:
+    text: County profiles
+    style: $body
+    fontSize: 12.8
+    color: $text
+- elementId: text_16
+  elementType: text
+  bounds:
+  - 672
+  - 289
+  - 26
+  - 20
+  content:
+    text: '04'
+    style: $label
+    fontSize: 8.5
+    color: $mint
+- elementId: text_17
+  elementType: text
+  bounds:
+  - 704
+  - 289
+  - 208
+  - 24
+  content:
+    text: Model comparison
+    style: $body
+    fontSize: 12.8
+    color: $text
+- elementId: text_18
+  elementType: text
+  bounds:
+  - 672
+  - 323
+  - 26
+  - 20
+  content:
+    text: '05'
+    style: $label
+    fontSize: 8.5
+    color: $mint
+- elementId: text_19
+  elementType: text
+  bounds:
+  - 704
+  - 323
+  - 208
+  - 24
+  content:
+    text: Validation and robustness
+    style: $body
+    fontSize: 12.8
+    color: $text
+- elementId: text_20
+  elementType: text
+  bounds:
+  - 672
+  - 357
+  - 26
+  - 20
+  content:
+    text: '06'
+    style: $label
+    fontSize: 8.5
+    color: $mint
+- elementId: text_21
+  elementType: text
+  bounds:
+  - 704
+  - 357
+  - 208
+  - 24
+  content:
+    text: Methods and data
+    style: $body
+    fontSize: 12.8
+    color: $text
+- elementId: text_22
+  elementType: text
+  bounds:
+  - 672
+  - 391
+  - 26
+  - 20
+  content:
+    text: '07'
+    style: $label
+    fontSize: 8.5
+    color: $mint
+- elementId: text_23
+  elementType: text
+  bounds:
+  - 704
+  - 391
+  - 208
+  - 24
+  content:
+    text: Conclusions and responsible use
+    style: $body
+    fontSize: 12.8
+    color: $text
+- elementId: line_24
+  elementType: line
+  bounds:
+  - 672
+  - 432
+  - 240
+  - 1
+  viewBox:
+  - 240
+  - 1
+  points: 0,0.5 240,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_25
+  elementType: text
+  bounds:
+  - 672
+  - 446
+  - 240
+  - 36
+  content:
+    text: Interactive filters, county map, model support, sensitivity controls, and CSV downloads.
+    style: $small
+    fontSize: 11.3
+    color: $muted
+    lineHeight: 1.25
+- elementId: text_26
+  elementType: text
+  bounds:
+  - 48
+  - 482
+  - 864
+  - 18
+  content:
+    text: The app reads verified precomputed outputs. It does not retrain models, alter official records, or require private data.
+    style: $source

@@ -1,0 +1,12 @@
+pandas>=2.0,<3
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+scikit-learn>=1.4,<2
+pymupdf>=1.24,<2
+requests>=2.31,<3
+plotly>=5.20,<7
+streamlit>=1.40,<2
+tensorflow-cpu>=2.16,<3; platform_system != "Darwin"
+tensorflow>=2.16,<3; platform_system == "Darwin"
+jupyter>=1.0,<2

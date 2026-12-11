@@ -1,0 +1,55 @@
+{
+  "study": "Unsupervised anomaly detection in Kenyan county government budget implementation data",
+  "random_state": 42,
+  "contamination": 0.12,
+  "features": [
+    "overall_absorption",
+    "dev_absorption",
+    "rec_absorption",
+    "osr_performance",
+    "dev_budget_share",
+    "personnel_share",
+    "arrears_ratio",
+    "log_budget"
+  ],
+  "county_period_observations": 141,
+  "counties": 47,
+  "periods": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "reference_observations": 63,
+  "tensorflow_version": "2.21.0",
+  "autoencoder": {
+    "architecture": "8-4-2-4-8",
+    "epochs": 300,
+    "batch_size": 47,
+    "optimizer": "Adam",
+    "learning_rate": 0.01
+  },
+  "source_reports": [
+    {
+      "period": "Q1",
+      "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-the-first-quarter-of-fy-2025-26/?wpdmdl=16323",
+      "filename": "FY2025_26_Q1.pdf",
+      "sha256": "574a08ff77688e0b91cc214c17602ea14997b95109c73a90c5b3c2dc7b399006",
+      "publication": "November 2025"
+    },
+    {
+      "period": "Q2",
+      "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-first-half-of-fy-2025-26/?wpdmdl=16349",
+      "filename": "FY2025_26_Q2.pdf",
+      "sha256": "092f7f392f24113135ec08d72792a1c167ee2053b26a2e2c0abe3f6c4c925b5b",
+      "publication": "February 2026"
+    },
+    {
+      "period": "Q3",
+      "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-first-nine-months-of-fy-2025-26/?wpdmdl=16378",
+      "filename": "FY2025_26_Q3.pdf",
+      "sha256": "a8da8c34c8d72dcb23fd6f7c228a2a09918c6f5dd6a33ca780be20456a98bf96",
+      "publication": "May 2026"
+    }
+  ],
+  "ethics_note": "Flags identify statistical deviations for further professional review. They are not findings of wrongdoing."
+}

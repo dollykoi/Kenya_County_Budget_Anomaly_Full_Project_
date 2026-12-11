@@ -1,0 +1,158 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: text_1
+  elementType: text
+  bounds:
+  - 48
+  - 22
+  - 700
+  - 16
+  content:
+    text: RESULTS
+    style: $label
+    wrap: false
+- elementId: line_2
+  elementType: line
+  bounds:
+  - 48
+  - 48
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_3
+  elementType: text
+  bounds:
+  - 48
+  - 62
+  - 860
+  - 48
+  content:
+    text: 'County evidence: four persistent review counties'
+    style: $title
+- elementId: text_4
+  elementType: text
+  bounds:
+  - 48
+  - 111
+  - 850
+  - 30
+  content:
+    text: Persistence reduces the influence of a single unusual report, but the underlying drivers differ by county.
+    style: $subtitle
+- elementId: line_5
+  elementType: line
+  bounds:
+  - 48
+  - 503
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_6
+  elementType: text
+  bounds:
+  - 48
+  - 512
+  - 650
+  - 12
+  content:
+    text: CLAIRE WANGUI MWARARI  |  BSC DATA SCIENCE AND ANALYTICS
+    style: $footer
+    wrap: false
+- elementId: text_7
+  elementType: text
+  bounds:
+  - 862
+  - 511
+  - 50
+  - 13
+  content:
+    text: '22'
+    style: $footer
+    align:
+    - right
+    - top
+    wrap: false
+- elementId: text_8
+  elementType: text
+  bounds:
+  - 48
+  - 148
+  - 352
+  - 22
+  content:
+    text: MEAN MODEL CONSENSUS ACROSS PERIODS
+    style: $label
+    color: $cyan
+- elementId: image_9
+  elementType: image
+  bounds:
+  - 62
+  - 171
+  - 330
+  - 292
+  src: media/kenya_consensus_map.png
+  fit:
+    mode: contain
+- elementId: text_10
+  elementType: text
+  bounds:
+  - 430
+  - 148
+  - 482
+  - 22
+  content:
+    text: CONSENSUS BY PERIOD FOR PERSISTENT COUNTIES
+    style: $label
+    color: $mint
+- elementId: image_11
+  elementType: image
+  bounds:
+  - 430
+  - 176
+  - 482
+  - 220
+  src: media/persistence_matrix.png
+  fit:
+    mode: contain
+- elementId: text_12
+  elementType: text
+  bounds:
+  - 430
+  - 407
+  - 482
+  - 54
+  content:
+    text: Nairobi and Samburu appear in all three periods. Mombasa and Isiolo appear in two. These are recurrent statistical profiles, not recurrent findings of wrongdoing.
+    style: $body
+    fontSize: 13.5
+    color: $muted
+    lineHeight: 1.3
+- elementId: text_13
+  elementType: text
+  bounds:
+  - 48
+  - 482
+  - 864
+  - 18
+  content:
+    text: 'County boundaries: geoBoundaries through the Humanitarian Data Exchange. Map values are descriptive model-consensus averages.'
+    style: $source

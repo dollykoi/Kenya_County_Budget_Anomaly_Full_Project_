@@ -1,0 +1,37 @@
+version: v2
+title: Pilot Study Poster - Anomaly Detection in Kenyan County Budget Data
+size: [960, 1280]
+customFonts:
+  - family: Oranienbaum
+    src: "https://statics.kimi.ai/neo-design-static/p-font/Oranienbaum.ttf"
+  - family: Liter
+    src: "https://statics.kimi.ai/neo-design-static/p-font/Liter.ttf"
+theme:
+  colors:
+    paper: "#F7F4EC"
+    ink: "#22302B"
+    dark: "#1F3D33"
+    primary: "#2E5E4E"
+    mint: "#9CC3B4"
+    amber: "#C2703D"
+    hairline: "#E3DFD2"
+    faint: "#6B7A72"
+  textStyles:
+    cardLabel:
+      fontSize: 12
+      fontFamily: Liter
+      bold: true
+      letterSpacing: 2
+      color: "$primary"
+    body:
+      fontSize: 11.5
+      fontFamily: Liter
+      color: "$ink"
+      lineHeight: 1.35
+    small:
+      fontSize: 10.5
+      fontFamily: Liter
+      color: "$faint"
+      lineHeight: 1.3
+pages:
+  - pages/1_poster.page

@@ -1,0 +1,537 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: text_1
+  elementType: text
+  bounds:
+  - 48
+  - 22
+  - 700
+  - 16
+  content:
+    text: REFERENCES
+    style: $label
+    wrap: false
+- elementId: line_2
+  elementType: line
+  bounds:
+  - 48
+  - 48
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_3
+  elementType: text
+  bounds:
+  - 48
+  - 62
+  - 860
+  - 48
+  content:
+    text: Selected references
+    style: $title
+- elementId: text_4
+  elementType: text
+  bounds:
+  - 48
+  - 111
+  - 850
+  - 30
+  content:
+    text: The complete reference list and official source hashes are provided in the full project report.
+    style: $subtitle
+- elementId: line_5
+  elementType: line
+  bounds:
+  - 48
+  - 503
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_6
+  elementType: text
+  bounds:
+  - 48
+  - 512
+  - 650
+  - 12
+  content:
+    text: CLAIRE WANGUI MWARARI  |  BSC DATA SCIENCE AND ANALYTICS
+    style: $footer
+    wrap: false
+- elementId: text_7
+  elementType: text
+  bounds:
+  - 862
+  - 511
+  - 50
+  - 13
+  content:
+    text: '28'
+    style: $footer
+    align:
+    - right
+    - top
+    wrap: false
+- elementId: text_8
+  elementType: text
+  bounds:
+  - 48
+  - 148
+  - 412
+  - 36
+  content:
+    text: 'Abadi, M., et al. (2016). TensorFlow: A system for large-scale machine learning. USENIX OSDI, 265-283.'
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_9
+  elementType: line
+  bounds:
+  - 48
+  - 185
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_10
+  elementType: text
+  bounds:
+  - 48
+  - 189
+  - 412
+  - 36
+  content:
+    text: 'Chandola, V., Banerjee, A., & Kumar, V. (2009). Anomaly detection: A survey. ACM Computing Surveys, 41(3), 1-58.'
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_11
+  elementType: line
+  bounds:
+  - 48
+  - 226
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_12
+  elementType: text
+  bounds:
+  - 48
+  - 230
+  - 412
+  - 36
+  content:
+    text: Chollet, F. (2015). Keras. https://keras.io
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_13
+  elementType: line
+  bounds:
+  - 48
+  - 267
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_14
+  elementType: text
+  bounds:
+  - 48
+  - 271
+  - 412
+  - 36
+  content:
+    text: Constitution of Kenya, 2010.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_15
+  elementType: line
+  bounds:
+  - 48
+  - 308
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_16
+  elementType: text
+  bounds:
+  - 48
+  - 312
+  - 412
+  - 36
+  content:
+    text: Ester, M., et al. (1996). A density-based algorithm for discovering clusters in large spatial databases with noise. KDD, 226-231.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_17
+  elementType: line
+  bounds:
+  - 48
+  - 349
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_18
+  elementType: text
+  bounds:
+  - 48
+  - 353
+  - 412
+  - 36
+  content:
+    text: Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_19
+  elementType: line
+  bounds:
+  - 48
+  - 390
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_20
+  elementType: text
+  bounds:
+  - 48
+  - 394
+  - 412
+  - 36
+  content:
+    text: Liu, F. T., Ting, K. M., & Zhou, Z. H. (2008). Isolation Forest. IEEE ICDM, 413-422.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_21
+  elementType: line
+  bounds:
+  - 48
+  - 431
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_22
+  elementType: text
+  bounds:
+  - 48
+  - 435
+  - 412
+  - 36
+  content:
+    text: Lu, H. (2025). Evaluating SVM, Isolation Forest, and DBSCAN for anomaly detection. ITM Web of Conferences, 70, 04012.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: text_23
+  elementType: text
+  bounds:
+  - 500
+  - 148
+  - 412
+  - 36
+  content:
+    text: Office of the Controller of Budget. (2025a). Annual County Governments Budget Implementation Review Report, FY 2024/25.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_24
+  elementType: line
+  bounds:
+  - 500
+  - 185
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_25
+  elementType: text
+  bounds:
+  - 500
+  - 189
+  - 412
+  - 36
+  content:
+    text: Office of the Controller of Budget. (2025b). County Governments Budget Implementation Review Report, First Quarter FY 2025/26.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_26
+  elementType: line
+  bounds:
+  - 500
+  - 226
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_27
+  elementType: text
+  bounds:
+  - 500
+  - 230
+  - 412
+  - 36
+  content:
+    text: Office of the Controller of Budget. (2026a). County Governments Budget Implementation Review Report, First Half FY 2025/26.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_28
+  elementType: line
+  bounds:
+  - 500
+  - 267
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_29
+  elementType: text
+  bounds:
+  - 500
+  - 271
+  - 412
+  - 36
+  content:
+    text: Office of the Controller of Budget. (2026b). County Governments Budget Implementation Review Report, First Nine Months FY 2025/26.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_30
+  elementType: line
+  bounds:
+  - 500
+  - 308
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_31
+  elementType: text
+  bounds:
+  - 500
+  - 312
+  - 412
+  - 36
+  content:
+    text: OECD. (2025). Using Artificial Intelligence in Public Financial Management. GOV/SBO(2025)4.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_32
+  elementType: line
+  bounds:
+  - 500
+  - 349
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_33
+  elementType: text
+  bounds:
+  - 500
+  - 353
+  - 412
+  - 36
+  content:
+    text: 'Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. JMLR, 12, 2825-2830.'
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_34
+  elementType: line
+  bounds:
+  - 500
+  - 390
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_35
+  elementType: text
+  bounds:
+  - 500
+  - 394
+  - 412
+  - 36
+  content:
+    text: Public Finance Management Act, No. 18 of 2012, Kenya.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: line_36
+  elementType: line
+  bounds:
+  - 500
+  - 431
+  - 412
+  - 1
+  viewBox:
+  - 412
+  - 1
+  points: 0,0.5 412,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.45
+    color: $border
+- elementId: text_37
+  elementType: text
+  bounds:
+  - 500
+  - 435
+  - 412
+  - 36
+  content:
+    text: Scholkopf, B., et al. (2001). Estimating the support of a high-dimensional distribution. Neural Computation, 13(7), 1443-1471.
+    style: $source
+    fontSize: 9.5
+    color: $muted
+    lineHeight: 1.18
+- elementId: text_38
+  elementType: text
+  bounds:
+  - 48
+  - 480
+  - 864
+  - 16
+  content:
+    text: Official report download URLs and SHA-256 hashes are listed in Appendix C of the full project report.
+    style: $source
+    fontSize: 9.2
+    color: $mint

@@ -1,0 +1,25 @@
+period,check,max_absolute_error,tolerance,passed
+Q1,Recurrent plus development budget equals total budget,0.010000000002037268,0.11,True
+Q1,Recurrent plus development expenditure equals total expenditure,4.547473508864641e-13,0.11,True
+Q1,Revenue target components equal total target,0.010000000000218279,0.11,True
+Q1,Revenue actual components equal total actual,0.010000000000019327,0.11,True
+Q1,Arrears components equal total arrears,0.010000000000218279,0.11,True
+Q1,Compensation plus operations equals recurrent expenditure,0.009999999999990905,0.11,True
+Q1,Economic classification totals match absorption table,0.0,0.11,True
+Q1,Published overall absorption equals rounded calculated rate,0.0,0.01,True
+Q2,Recurrent plus development budget equals total budget,0.010000000002037268,0.11,True
+Q2,Recurrent plus development expenditure equals total expenditure,0.010000000000218279,0.11,True
+Q2,Revenue target components equal total target,0.010000000000218279,0.11,True
+Q2,Revenue actual components equal total actual,0.010000000000218279,0.11,True
+Q2,Arrears components equal total arrears,0.010000000000218279,0.11,True
+Q2,Compensation plus operations equals recurrent expenditure,0.010000000000218279,0.11,True
+Q2,Economic classification totals match absorption table,0.0,0.11,True
+Q2,Published overall absorption equals rounded calculated rate,0.0,0.01,True
+Q3,Recurrent plus development budget equals total budget,0.010000000002037268,0.11,True
+Q3,Recurrent plus development expenditure equals total expenditure,9.094947017729282e-13,0.11,True
+Q3,Revenue target components equal total target,0.010000000000218279,0.11,True
+Q3,Revenue actual components equal total actual,0.010000000000218279,0.11,True
+Q3,Arrears components equal total arrears,0.010000000000218279,0.11,True
+Q3,Compensation plus operations equals recurrent expenditure,9.094947017729282e-13,0.11,True
+Q3,Economic classification totals match absorption table,0.0,0.11,True
+Q3,Published overall absorption equals rounded calculated rate,0.0,0.01,True

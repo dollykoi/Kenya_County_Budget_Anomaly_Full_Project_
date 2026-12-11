@@ -1,0 +1,48 @@
+rank,county,periods_flagged,periods_high_priority,mean_consensus,maximum_consensus,total_model_flags,mean_arrears_ratio,mean_osr_performance,mean_overall_absorption,reference_periods,q3_consensus,q3_review_flag,q3_explanation,persistent_flag
+1,Nairobi,3,3,3.3333333333333335,4,10,148.66377609231907,29.0,38.666666666666664,3,4,1,arrears to budget ratio high (+4.94 SD); budget size high (+3.34 SD); recurrent absorption high (+3.11 SD),1
+2,Samburu,3,2,3.0,4,9,7.006721293598063,85.66666666666667,32.0,2,4,1,OSR performance high (+3.66 SD); budget size low (-1.12 SD); recurrent absorption high (+1.02 SD),1
+3,Mombasa,2,1,2.3333333333333335,4,7,102.40624287992709,46.333333333333336,29.666666666666668,3,4,1,arrears to budget ratio high (+3.67 SD); personnel expenditure share high (+2.15 SD); development budget share low (-1.46 SD),1
+4,Isiolo,2,2,2.0,3,6,11.75369231911401,29.333333333333332,30.0,0,0,0,budget size low (-1.30 SD); recurrent absorption low (-1.22 SD); OSR performance low (-0.76 SD),1
+5,Kiambu,1,1,1.6666666666666667,4,5,27.337045560614982,23.0,28.0,2,0,0,budget size high (+2.01 SD); OSR performance low (-0.99 SD); personnel expenditure share low (-0.96 SD),0
+6,Garissa,1,0,1.3333333333333333,2,4,8.8099331160316,72.0,31.333333333333332,1,1,0,OSR performance high (+2.30 SD); development absorption high (+0.66 SD); recurrent absorption low (-0.66 SD),0
+7,Lamu,1,1,1.3333333333333333,3,4,11.703931003558035,44.333333333333336,25.333333333333332,2,1,0,budget size low (-2.09 SD); development absorption low (-1.70 SD); overall absorption low (-1.61 SD),0
+8,Nakuru,1,0,1.3333333333333333,2,4,65.66338057095912,36.333333333333336,28.0,3,2,1,arrears to budget ratio high (+2.12 SD); budget size high (+1.54 SD); development absorption low (-1.00 SD),0
+9,Tharaka-Nithi,1,1,1.3333333333333333,3,4,9.367036204949068,42.666666666666664,31.0,0,0,0,budget size low (-1.32 SD); personnel expenditure share high (+0.99 SD); recurrent absorption low (-0.80 SD),0
+10,Kilifi,1,0,1.0,2,3,6.42476974076435,32.666666666666664,34.0,1,2,1,development budget share high (+2.16 SD); personnel expenditure share low (-2.05 SD); recurrent absorption high (+1.43 SD),0
+11,Kitui,1,1,1.0,3,3,20.949382693677844,38.333333333333336,36.0,0,0,0,recurrent absorption high (+0.74 SD); budget size high (+0.45 SD); overall absorption high (+0.44 SD),0
+12,Narok,1,1,1.0,3,3,6.490682136405614,44.0,32.0,0,0,0,budget size high (+0.86 SD); arrears to budget ratio low (-0.48 SD); overall absorption high (+0.44 SD),0
+13,Wajir,1,1,1.0,3,3,6.329383867520463,38.666666666666664,31.666666666666668,1,0,0,development absorption high (+2.06 SD); overall absorption high (+1.29 SD); personnel expenditure share low (-0.99 SD),0
+14,Elgeyo-Marakwet,0,0,0.6666666666666666,1,2,8.397771201216775,38.333333333333336,26.0,1,0,0,development budget share high (+1.64 SD); budget size low (-0.89 SD); overall absorption low (-0.77 SD),0
+15,Kirinyaga,0,0,0.6666666666666666,1,2,6.149147450139459,55.666666666666664,32.666666666666664,1,1,0,OSR performance high (+1.97 SD); personnel expenditure share low (-1.22 SD); budget size low (-0.98 SD),0
+16,Siaya,0,0,0.6666666666666666,1,2,8.400151954063597,12.0,20.333333333333332,3,1,0,overall absorption low (-1.97 SD); OSR performance low (-1.88 SD); development budget share high (+1.77 SD),0
+17,Turkana,0,0,0.6666666666666666,1,2,5.9636708284890405,11.0,25.0,3,1,0,OSR performance low (-2.17 SD); budget size high (+1.23 SD); overall absorption low (-0.77 SD),0
+18,Uasin Gishu,0,0,0.6666666666666666,1,2,15.051027546655895,30.333333333333332,29.666666666666668,2,1,0,overall absorption low (-1.73 SD); development absorption low (-1.53 SD); recurrent absorption low (-1.36 SD),0
+19,Bungoma,0,0,0.3333333333333333,1,1,9.841096666694519,31.666666666666668,37.666666666666664,1,0,0,development budget share low (-1.17 SD); budget size high (+0.89 SD); personnel expenditure share high (+0.88 SD),0
+20,Kajiado,0,0,0.3333333333333333,1,1,38.64932860125039,25.333333333333332,25.0,3,0,0,development absorption low (-1.88 SD); personnel expenditure share high (+1.43 SD); overall absorption low (-1.13 SD),0
+21,Kisumu,0,0,0.3333333333333333,1,1,9.87029988635473,17.333333333333332,23.666666666666668,3,1,0,recurrent absorption low (-1.78 SD); overall absorption low (-1.37 SD); OSR performance low (-1.37 SD),0
+22,Kwale,0,0,0.3333333333333333,1,1,7.575836073279773,30.333333333333332,26.0,2,1,0,development budget share high (+2.68 SD); personnel expenditure share low (-1.41 SD); overall absorption low (-0.77 SD),0
+23,Laikipia,0,0,0.3333333333333333,1,1,15.644187531779563,39.0,25.0,2,1,0,development budget share high (+1.95 SD); budget size low (-0.78 SD); recurrent absorption high (+0.60 SD),0
+24,Machakos,0,0,0.3333333333333333,1,1,9.237689490546122,34.666666666666664,38.333333333333336,0,1,0,recurrent absorption high (+1.57 SD); development budget share low (-1.50 SD); overall absorption high (+1.05 SD),0
+25,Marsabit,0,0,0.3333333333333333,1,1,6.901621242072397,28.666666666666668,40.666666666666664,0,0,0,development absorption high (+1.80 SD); overall absorption high (+1.77 SD); recurrent absorption high (+1.57 SD),0
+26,Nandi,0,0,0.3333333333333333,1,1,7.521690098113983,31.333333333333332,37.0,1,0,0,development absorption high (+2.15 SD); personnel expenditure share low (-1.91 SD); overall absorption high (+1.41 SD),0
+27,Nyeri,0,0,0.3333333333333333,1,1,23.75971853298228,44.0,34.333333333333336,1,0,0,personnel expenditure share high (+1.40 SD); recurrent absorption high (+1.29 SD); development budget share low (-0.91 SD),0
+28,Taita-Taveta,0,0,0.3333333333333333,1,1,6.689470886338924,28.0,34.0,0,1,0,personnel expenditure share high (+1.37 SD); development budget share low (-1.26 SD); budget size low (-1.04 SD),0
+29,Tana River,0,0,0.3333333333333333,1,1,5.919160678128932,26.666666666666668,20.666666666666668,3,0,0,overall absorption low (-1.49 SD); development budget share high (+1.33 SD); development absorption low (-1.18 SD),0
+30,Baringo,0,0,0.0,0,0,10.840844837698755,33.666666666666664,25.333333333333332,2,0,0,personnel expenditure share high (+1.38 SD); development absorption low (-1.18 SD); overall absorption low (-1.01 SD),0
+31,Bomet,0,0,0.0,0,0,12.907313819869364,27.0,30.666666666666668,1,0,0,development absorption high (+1.01 SD); overall absorption high (+0.68 SD); OSR performance low (-0.57 SD),0
+32,Busia,0,0,0.0,0,0,7.071452345360197,31.666666666666668,30.333333333333332,1,0,0,OSR performance low (-0.43 SD); development budget share low (-0.37 SD); arrears to budget ratio low (-0.35 SD),0
+33,Embu,0,0,0.0,0,0,8.929043500829602,37.666666666666664,26.0,0,0,0,recurrent absorption low (-1.64 SD); overall absorption low (-0.89 SD); budget size low (-0.85 SD),0
+34,Homa Bay,0,0,0.0,0,0,7.476402013525074,40.333333333333336,30.333333333333332,0,0,0,personnel expenditure share high (+1.57 SD); arrears to budget ratio low (-0.29 SD); recurrent absorption low (-0.24 SD),0
+35,Kakamega,0,0,0.0,0,0,14.472685531823691,30.0,33.666666666666664,0,0,0,development budget share low (-1.55 SD); budget size high (+0.83 SD); overall absorption high (+0.68 SD),0
+36,Kericho,0,0,0.0,0,0,9.552139055196369,19.333333333333332,25.333333333333332,3,0,0,recurrent absorption low (-1.36 SD); overall absorption low (-1.13 SD); personnel expenditure share high (+1.02 SD),0
+37,Kisii,0,0,0.0,0,0,9.358846980172148,23.333333333333332,26.0,3,0,0,development budget share high (+1.45 SD); budget size high (+1.25 SD); OSR performance low (-1.09 SD),0
+38,Makueni,0,0,0.0,0,0,11.77549897541001,35.666666666666664,33.0,0,0,0,development absorption high (+0.49 SD); OSR performance high (+0.32 SD); overall absorption high (+0.20 SD),0
+39,Mandera,0,0,0.0,0,0,6.998821583474723,25.666666666666668,35.0,1,0,0,personnel expenditure share low (-1.43 SD); development absorption high (+1.19 SD); OSR performance low (-0.94 SD),0
+40,Meru,0,0,0.0,0,0,8.290493125902453,37.666666666666664,40.333333333333336,0,0,0,development absorption high (+2.06 SD); overall absorption high (+2.01 SD); recurrent absorption high (+1.85 SD),0
+41,Migori,0,0,0.0,0,0,11.520719761519544,40.666666666666664,30.333333333333332,2,0,0,development absorption low (-0.91 SD); personnel expenditure share low (-0.48 SD); overall absorption low (-0.40 SD),0
+42,Murang'a,0,0,0.0,0,0,5.792761075668025,38.666666666666664,30.0,0,0,0,development budget share low (-0.98 SD); recurrent absorption low (-0.80 SD); development absorption high (+0.66 SD),0
+43,Nyamira,0,0,0.0,0,0,6.930440381049313,27.333333333333332,31.333333333333332,1,0,0,budget size low (-0.95 SD); development absorption high (+0.84 SD); overall absorption high (+0.80 SD),0
+44,Nyandarua,0,0,0.0,0,0,10.157662245079818,30.666666666666668,25.666666666666668,0,0,0,budget size low (-0.72 SD); development absorption low (-0.65 SD); overall absorption low (-0.52 SD),0
+45,Trans Nzoia,0,0,0.0,0,0,7.405174204399021,46.333333333333336,31.666666666666668,1,0,0,development absorption high (+1.19 SD); OSR performance high (+0.98 SD); budget size low (-0.59 SD),0
+46,Vihiga,0,0,0.0,0,0,7.177188058102153,45.333333333333336,33.0,2,0,0,budget size low (-1.18 SD); OSR performance high (+0.79 SD); recurrent absorption high (+0.74 SD),0
+47,West Pokot,0,0,0.0,0,0,7.861706346447132,52.666666666666664,31.333333333333332,2,0,0,development budget share low (-1.40 SD); OSR performance high (+1.12 SD); budget size low (-0.85 SD),0

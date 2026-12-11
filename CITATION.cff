@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Citation metadata for the software and research outputs."
+title: "Unsupervised Anomaly Detection in Kenyan County Government Budget Expenditure Using Machine Learning"
+type: software
+authors:
+  - family-names: Mwarari
+    given-names: Claire Wangui
+date-released: 2026-12-09
+version: 1.0.1
+keywords:
+  - anomaly detection
+  - county governments
+  - Kenya
+  - public financial management
+  - unsupervised learning
+  - Streamlit
+license: MIT

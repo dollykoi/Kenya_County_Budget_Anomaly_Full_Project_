@@ -1,0 +1,272 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: text_1
+  elementType: text
+  bounds:
+  - 48
+  - 22
+  - 700
+  - 16
+  content:
+    text: INTRODUCTION
+    style: $label
+    wrap: false
+- elementId: line_2
+  elementType: line
+  bounds:
+  - 48
+  - 48
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_3
+  elementType: text
+  bounds:
+  - 48
+  - 62
+  - 860
+  - 48
+  content:
+    text: Problem statement and purpose
+    style: $title
+- elementId: text_4
+  elementType: text
+  bounds:
+  - 48
+  - 111
+  - 850
+  - 30
+  content:
+    text: The research concerns consistent detection and responsible communication of unusual fiscal profiles.
+    style: $subtitle
+- elementId: line_5
+  elementType: line
+  bounds:
+  - 48
+  - 503
+  - 864
+  - 1
+  viewBox:
+  - 864
+  - 1
+  points: 0,0.5 864,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_6
+  elementType: text
+  bounds:
+  - 48
+  - 512
+  - 650
+  - 12
+  content:
+    text: CLAIRE WANGUI MWARARI  |  BSC DATA SCIENCE AND ANALYTICS
+    style: $footer
+    wrap: false
+- elementId: text_7
+  elementType: text
+  bounds:
+  - 862
+  - 511
+  - 50
+  - 13
+  content:
+    text: '04'
+    style: $footer
+    align:
+    - right
+    - top
+    wrap: false
+- elementId: text_8
+  elementType: text
+  bounds:
+  - 48
+  - 150
+  - 410
+  - 28
+  content:
+    text: THE PROBLEM
+    style: $label
+    color: $coral
+- elementId: text_9
+  elementType: text
+  bounds:
+  - 48
+  - 190
+  - 28
+  - 24
+  content:
+    text: '01'
+    style: $label
+    color: $muted
+- elementId: text_10
+  elementType: text
+  bounds:
+  - 88
+  - 190
+  - 370
+  - 66
+  content:
+    text: Manual review is difficult to apply uniformly across every county, report, and fiscal indicator.
+    style: $body
+    fontSize: 15.5
+    color: $text
+    lineHeight: 1.32
+- elementId: line_11
+  elementType: line
+  bounds:
+  - 88
+  - 262
+  - 370
+  - 1
+  viewBox:
+  - 370
+  - 1
+  points: 0,0.5 370,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_12
+  elementType: text
+  bounds:
+  - 48
+  - 278
+  - 28
+  - 24
+  content:
+    text: '02'
+    style: $label
+    color: $muted
+- elementId: text_13
+  elementType: text
+  bounds:
+  - 88
+  - 278
+  - 370
+  - 66
+  content:
+    text: Single thresholds and aggregate rankings may miss unusual combinations of absorption, revenue, arrears, and expenditure composition.
+    style: $body
+    fontSize: 15.5
+    color: $text
+    lineHeight: 1.32
+- elementId: line_14
+  elementType: line
+  bounds:
+  - 88
+  - 350
+  - 370
+  - 1
+  viewBox:
+  - 370
+  - 1
+  points: 0,0.5 370,0.5
+  curve: sharp
+  border:
+    style: solid
+    width: 0.7
+    color: $border
+- elementId: text_15
+  elementType: text
+  bounds:
+  - 48
+  - 366
+  - 28
+  - 24
+  content:
+    text: '03'
+    style: $label
+    color: $muted
+- elementId: text_16
+  elementType: text
+  bounds:
+  - 88
+  - 366
+  - 370
+  - 66
+  content:
+    text: Without a transparent method, review selection can overemphasise one county, one indicator, or one reporting period.
+    style: $body
+    fontSize: 15.5
+    color: $text
+    lineHeight: 1.32
+- elementId: line_17
+  elementType: line
+  bounds:
+  - 502
+  - 151
+  - 1
+  - 295
+  viewBox:
+  - 1
+  - 295
+  points: 0.5,0 0.5,295
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $border
+- elementId: text_18
+  elementType: text
+  bounds:
+  - 544
+  - 150
+  - 368
+  - 28
+  content:
+    text: THE PURPOSE
+    style: $label
+    color: $mint
+- elementId: text_19
+  elementType: text
+  bounds:
+  - 544
+  - 192
+  - 348
+  - 156
+  content:
+    text: To develop and evaluate an automated, unsupervised anomaly detection system for Kenyan county government budget implementation data.
+    fontSize: 23
+    color: $text
+    bold: true
+    lineHeight: 1.18
+    fontFamily: Space Grotesk
+- elementId: text_20
+  elementType: text
+  bounds:
+  - 544
+  - 364
+  - 348
+  - 70
+  content:
+    text: The system extracts comparable records, compares four algorithms, identifies persistent review priorities, and presents explained outputs through an interactive dashboard.
+    style: $body
+    fontSize: 15
+    color: $muted
+    lineHeight: 1.35
+- elementId: text_21
+  elementType: text
+  bounds:
+  - 48
+  - 482
+  - 864
+  - 18
+  content:
+    text: Research problem and purpose as stated in the approved proposal and full project report.
+    style: $source

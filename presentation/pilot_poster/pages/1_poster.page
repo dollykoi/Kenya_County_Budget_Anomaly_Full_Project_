@@ -1,0 +1,457 @@
+pageType: content
+background:
+  type: solid
+  color: "$paper"
+elements:
+  # ================= MASTHEAD =================
+  - elementId: masthead
+    elementType: shape
+    bounds: [0, 0, 960, 208]
+    shapeName: rect
+    fill: {type: solid, color: "$dark"}
+  - elementId: masthead-accent
+    elementType: shape
+    bounds: [0, 208, 960, 4]
+    shapeName: rect
+    fill: {type: solid, color: "$amber"}
+  - elementId: kicker
+    elementType: text
+    bounds: [48, 26, 640, 20]
+    content:
+      fontFamily: Liter
+      fontSize: 12
+      bold: true
+      letterSpacing: 3
+      color: "$mint"
+      wrap: false
+      text: PILOT STUDY · BSc DATA SCIENCE AND ANALYTICS · PUBLIC FINANCE
+  - elementId: title
+    elementType: text
+    bounds: [44, 48, 660, 66]
+    content:
+      fontFamily: Oranienbaum
+      fontSize: 52
+      color: "#FFFFFF"
+      wrap: false
+      text: Spotting Fiscal Outliers
+  - elementId: subtitle
+    elementType: text
+    bounds: [48, 120, 620, 70]
+    content:
+      fontFamily: Liter
+      fontSize: 15.5
+      color: "#DCE8E2"
+      lineHeight: 1.4
+      text: |
+        <p>Unsupervised anomaly detection on the budgets of Kenya's 47 county governments - piloted end-to-end on the real OCoB annual report for FY 2024/25</p>
+  - elementId: author
+    elementType: text
+    bounds: [692, 30, 224, 160]
+    content:
+      fontFamily: Liter
+      fontSize: 12.5
+      color: "#FFFFFF"
+      lineHeight: 1.5
+      align: [right, top]
+      text: |
+        <p style="text-align:right"><strong>Claire Wangui Mwarari</strong></p>
+        <p style="text-align:right"><span style="color:$mint">Course</span> · DSA 3900</p>
+        <p style="text-align:right"><span style="color:$mint">Date</span> · October 2026</p>
+
+  # ================= 1 · BACKGROUND =================
+  - elementId: bg-card
+    elementType: shape
+    bounds: [40, 226, 880, 120]
+    shapeName: roundRect
+    adjustments: [7000]
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "$hairline"}
+  - elementId: bg-label
+    elementType: text
+    bounds: [56, 240, 400, 18]
+    content:
+      style: "$cardLabel"
+      wrap: false
+      text: 1 · BACKGROUND
+  - elementId: bg-body
+    elementType: text
+    bounds: [56, 278, 848, 60]
+    content:
+      style: "$body"
+      fontSize: 11.5
+      text: |
+        <p>Kenya's 47 county governments budgeted <strong>Kshs 601.69 billion</strong> in FY 2024/25. The primary public record of how that money is spent is the OCoB's Budget Implementation Review Report - but at <strong>607 pages</strong> of dense tables, systematic county-by-county comparison is slow, manual and error-prone, and weak budget absorption is already a recognised PFM concern (Waweru &amp; Ndunda, 2026). Unsupervised machine learning offers a scalable first pass: <strong>flag the counties whose fiscal behaviour deviates from their peers</strong>, so human auditors know where to look first.</p>
+
+  # ================= 2 · OBJECTIVES =================
+  - elementId: obj-card
+    elementType: shape
+    bounds: [40, 360, 880, 134]
+    shapeName: roundRect
+    adjustments: [7000]
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "$hairline"}
+  - elementId: obj-label
+    elementType: text
+    bounds: [56, 374, 400, 18]
+    content:
+      style: "$cardLabel"
+      wrap: false
+      text: 2 · OBJECTIVES OF THE PILOT
+  - elementId: obj-left
+    elementType: text
+    bounds: [56, 398, 412, 88]
+    content:
+      style: "$body"
+      fontSize: 11
+      lineHeight: 1.4
+      text: |
+        <p><strong>1.</strong> Acquire a real OCoB report programmatically and verify file integrity</p>
+        <p><strong>2.</strong> Extract county-level tables for all 47 counties - no manual transcription</p>
+        <p><strong>3.</strong> Engineer the eight fiscal features defined in the proposal</p>
+  - elementId: obj-right
+    elementType: text
+    bounds: [500, 398, 404, 88]
+    content:
+      style: "$body"
+      fontSize: 11
+      lineHeight: 1.4
+      text: |
+        <p><strong>4.</strong> Train and compare the four proposed anomaly-detection models</p>
+        <p><strong>5.</strong> Validate the flags against issues documented in the report itself</p>
+        <p><strong>6.</strong> Derive lessons and design decisions for the main project</p>
+  - elementId: obj-divider
+    elementType: shape
+    bounds: [480, 400, 1, 80]
+    shapeName: rect
+    fill: {type: solid, color: "$hairline"}
+
+  # ================= 3 · METHODOLOGY =================
+  - elementId: meth-card
+    elementType: shape
+    bounds: [40, 508, 880, 224]
+    shapeName: roundRect
+    adjustments: [4000]
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "$hairline"}
+  - elementId: meth-label
+    elementType: text
+    bounds: [56, 522, 500, 18]
+    content:
+      style: "$cardLabel"
+      wrap: false
+      text: 3 · METHODOLOGY
+  - elementId: meth-source
+    elementType: text
+    bounds: [56, 548, 412, 34]
+    content:
+      style: "$body"
+      fontSize: 11
+      text: |
+        <p><strong>Data:</strong> OCoB Annual CBIRR, FY 2024/25 - public, 607 pages, August 2025. Real report, not dummy data: the pilot exists to de-risk extraction.</p>
+  - elementId: meth-steps
+    elementType: text
+    bounds: [56, 590, 412, 130]
+    content:
+      style: "$body"
+      fontSize: 11
+      lineHeight: 1.35
+      text: |
+        <p><strong>1 · Acquire</strong> - ranged, resumable download of the 47.3 MB PDF from cob.go.ke, byte-verified</p>
+        <p><strong>2 · Extract</strong> - county-anchored parser reads 4 tables; 47/47 counties, audited against the report's own prose</p>
+        <p><strong>3 · Engineer</strong> - 8 fiscal features: absorption, own revenue, arrears, budget structure; standardised</p>
+        <p><strong>4 · Detect</strong> - Isolation Forest · Autoencoder · DBSCAN · One-Class SVM</p>
+        <p><strong>5 · Rank</strong> - consensus: how many models flag a county (2+ = flagged)</p>
+  - elementId: meth-divider
+    elementType: shape
+    bounds: [484, 550, 1, 168]
+    shapeName: rect
+    fill: {type: solid, color: "$hairline"}
+  - elementId: meth-models-head
+    elementType: text
+    bounds: [500, 548, 404, 20]
+    content:
+      style: "$body"
+      fontSize: 11
+      wrap: false
+      text: |
+        <p><strong>Four unsupervised notions of "unusual"</strong> (random seeds fixed at 42):</p>
+  - elementId: meth-models
+    elementType: text
+    bounds: [500, 572, 404, 112]
+    content:
+      style: "$body"
+      fontSize: 11
+      lineHeight: 1.35
+      text: |
+        <p><strong>Isolation Forest</strong> - 300 trees, contamination 0.12</p>
+        <p><strong>Autoencoder</strong> - 8-4-2-4-8 bottleneck MLP; high reconstruction error = anomalous</p>
+        <p><strong>DBSCAN</strong> - density-based; eps 2.45 set algorithmically from the k-distance knee</p>
+        <p><strong>One-Class SVM</strong> - RBF kernel, nu 0.12</p>
+  - elementId: meth-eval
+    elementType: text
+    bounds: [500, 688, 404, 34]
+    content:
+      style: "$body"
+      fontSize: 11
+      text: |
+        <p><strong>Evaluation:</strong> benchmarked against <strong>11 counties</strong> the OCoB's own narrative singles out → precision / recall / F1.</p>
+
+  # ================= 4 · ANALYSIS =================
+  - elementId: ana-card
+    elementType: shape
+    bounds: [40, 746, 880, 328]
+    shapeName: roundRect
+    adjustments: [3000]
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "$hairline"}
+  - elementId: ana-label
+    elementType: text
+    bounds: [56, 760, 600, 18]
+    content:
+      style: "$cardLabel"
+      wrap: false
+      text: 4 · ANALYSIS - WHAT THE MODELS FOUND
+  - elementId: ana-short-label
+    elementType: text
+    bounds: [56, 790, 300, 16]
+    content:
+      style: "$cardLabel"
+      fontSize: 10.5
+      color: "$faint"
+      wrap: false
+      text: THE SHORTLIST - 3+ MODELS AGREE
+  - elementId: ana-badge-1
+    elementType: shape
+    bounds: [56, 814, 42, 19]
+    shapeName: roundRect
+    adjustments: [30000]
+    fill: {type: solid, color: "$dark"}
+  - elementId: ana-badge-1t
+    elementType: text
+    bounds: [56, 814, 42, 19]
+    content: {fontFamily: Liter, fontSize: 10.5, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: 4/4}
+  - elementId: ana-row-1
+    elementType: text
+    bounds: [106, 812, 254, 38]
+    content:
+      style: "$body"
+      fontSize: 10.5
+      lineHeight: 1.3
+      text: |
+        <p><strong>Nandi</strong> - recurrent absorption 102%: overspent its recurrent budget</p>
+  - elementId: ana-badge-2
+    elementType: shape
+    bounds: [56, 852, 42, 19]
+    shapeName: roundRect
+    adjustments: [30000]
+    fill: {type: solid, color: "$dark"}
+  - elementId: ana-badge-2t
+    elementType: text
+    bounds: [56, 852, 42, 19]
+    content: {fontFamily: Liter, fontSize: 10.5, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: 4/4}
+  - elementId: ana-row-2
+    elementType: text
+    bounds: [106, 850, 254, 38]
+    content:
+      style: "$body"
+      fontSize: 10.5
+      lineHeight: 1.3
+      text: |
+        <p><strong>Kisumu</strong> - lowest absorption in Kenya (62%); dev. absorption 29%</p>
+  - elementId: ana-badge-3
+    elementType: shape
+    bounds: [56, 890, 42, 19]
+    shapeName: roundRect
+    adjustments: [30000]
+    fill: {type: solid, color: "$dark"}
+  - elementId: ana-badge-3t
+    elementType: text
+    bounds: [56, 890, 42, 19]
+    content: {fontFamily: Liter, fontSize: 10.5, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: 4/4}
+  - elementId: ana-row-3
+    elementType: text
+    bounds: [106, 888, 254, 38]
+    content:
+      style: "$body"
+      fontSize: 10.5
+      lineHeight: 1.3
+      text: |
+        <p><strong>Isiolo</strong> - absorption 63%; own revenue just 58% of target</p>
+  - elementId: ana-badge-4
+    elementType: shape
+    bounds: [56, 928, 42, 19]
+    shapeName: roundRect
+    adjustments: [30000]
+    fill: {type: solid, color: "$primary"}
+  - elementId: ana-badge-4t
+    elementType: text
+    bounds: [56, 928, 42, 19]
+    content: {fontFamily: Liter, fontSize: 10.5, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: 3/4}
+  - elementId: ana-row-4
+    elementType: text
+    bounds: [106, 926, 254, 38]
+    content:
+      style: "$body"
+      fontSize: 10.5
+      lineHeight: 1.3
+      text: |
+        <p><strong>Nairobi</strong> - pending bills of Kshs 63.52bn = 146% of its annual budget</p>
+  - elementId: ana-badge-5
+    elementType: shape
+    bounds: [56, 966, 42, 19]
+    shapeName: roundRect
+    adjustments: [30000]
+    fill: {type: solid, color: "$primary"}
+  - elementId: ana-badge-5t
+    elementType: text
+    bounds: [56, 966, 42, 19]
+    content: {fontFamily: Liter, fontSize: 10.5, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: 3/4}
+  - elementId: ana-row-5
+    elementType: text
+    bounds: [106, 964, 254, 38]
+    content:
+      style: "$body"
+      fontSize: 10.5
+      lineHeight: 1.3
+      text: |
+        <p><strong>Kilifi</strong> - absorption 74% despite the highest dev. budget share (53%)</p>
+  - elementId: ana-badge-6
+    elementType: shape
+    bounds: [56, 1004, 42, 19]
+    shapeName: roundRect
+    adjustments: [30000]
+    fill: {type: solid, color: "$primary"}
+  - elementId: ana-badge-6t
+    elementType: text
+    bounds: [56, 1004, 42, 19]
+    content: {fontFamily: Liter, fontSize: 10.5, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: 3/4}
+  - elementId: ana-row-6
+    elementType: text
+    bounds: [106, 1002, 254, 38]
+    content:
+      style: "$body"
+      fontSize: 10.5
+      lineHeight: 1.3
+      text: |
+        <p><strong>Kisii</strong> - collected 178% of its revenue target; absorbed only 66%</p>
+  - elementId: ana-note
+    elementType: text
+    bounds: [56, 1042, 300, 24]
+    content:
+      style: "$small"
+      fontSize: 10
+      text: An anomaly is not wrongdoing - flags prompt review, never accusation.
+  - elementId: ana-div-1
+    elementType: shape
+    bounds: [372, 792, 1, 268]
+    shapeName: rect
+    fill: {type: solid, color: "$hairline"}
+  - elementId: ana-cons-label
+    elementType: text
+    bounds: [388, 790, 250, 16]
+    content:
+      style: "$cardLabel"
+      fontSize: 10.5
+      color: "$faint"
+      wrap: false
+      text: CONSENSUS RANKING
+  - elementId: ana-cons-img
+    elementType: image
+    bounds: [388, 812, 250, 180]
+    src: media/fig_consensus.png
+    fit: {mode: contain}
+  - elementId: ana-cons-cap
+    elementType: text
+    bounds: [388, 998, 250, 62]
+    content:
+      style: "$small"
+      fontSize: 10
+      text: Nandi, Kisumu and Isiolo are flagged by every model; Nairobi, Kilifi and Kisii by three. Flag counts ranged 6-12 across models - agreement is the signal.
+  - elementId: ana-div-2
+    elementType: shape
+    bounds: [650, 792, 1, 268]
+    shapeName: rect
+    fill: {type: solid, color: "$hairline"}
+  - elementId: ana-val-label
+    elementType: text
+    bounds: [664, 790, 240, 16]
+    content:
+      style: "$cardLabel"
+      fontSize: 10.5
+      color: "$faint"
+      wrap: false
+      text: VALIDATION - P · R · F1
+  - elementId: ana-val-img
+    elementType: image
+    bounds: [664, 812, 240, 142]
+    src: media/fig_metrics.png
+    fit: {mode: contain}
+  - elementId: ana-val-txt
+    elementType: text
+    bounds: [664, 962, 240, 100]
+    content:
+      style: "$small"
+      fontSize: 10
+      text: |
+        <p>Against the 11 documented-issue counties, the <strong>consensus (2+ models)</strong> beats every single model:</p>
+        <p style="margin-top:4px"><span style="font-size:13px; color:$dark;"><strong>precision 0.75 · recall 0.55 · F1 0.63</strong></span></p>
+        <p style="margin-top:4px">3 of every 4 flags match a documented issue; misses are explainable borderline cases.</p>
+
+  # ================= 5 · FUTURE RECOMMENDATIONS =================
+  - elementId: fut-card
+    elementType: shape
+    bounds: [40, 1088, 880, 124]
+    shapeName: roundRect
+    adjustments: [7000]
+    fill: {type: solid, color: "#EAF3EF"}
+    border: {style: solid, width: 1, color: "$hairline"}
+  - elementId: fut-label
+    elementType: text
+    bounds: [56, 1102, 700, 18]
+    content:
+      style: "$cardLabel"
+      wrap: false
+      text: 5 · FUTURE RECOMMENDATIONS - FROM PILOT TO PROJECT
+  - elementId: fut-left
+    elementType: text
+    bounds: [56, 1126, 412, 80]
+    content:
+      style: "$body"
+      fontSize: 11
+      lineHeight: 1.4
+      text: |
+        <p><strong>1.</strong> Ingest every quarterly CBIRR since devolution - track flags for persistence over time</p>
+        <p><strong>2.</strong> Rebuild the autoencoder in TensorFlow/Keras, as the proposal states</p>
+        <p><strong>3.</strong> Sensitivity analysis on contamination, eps and nu settings</p>
+  - elementId: fut-right
+    elementType: text
+    bounds: [500, 1126, 404, 80]
+    content:
+      style: "$body"
+      fontSize: 11
+      lineHeight: 1.4
+      text: |
+        <p><strong>4.</strong> Cross-validate flags against Auditor-General reports (external benchmark)</p>
+        <p><strong>5.</strong> Per-flag explanations, so reviewers see which features drove each flag</p>
+        <p><strong>6.</strong> Deliver the interactive Streamlit dashboard around the consensus ranking</p>
+  - elementId: fut-divider
+    elementType: shape
+    bounds: [480, 1128, 1, 76]
+    shapeName: rect
+    fill: {type: solid, color: "$hairline"}
+
+  # ================= FOOTER =================
+  - elementId: footer-rule
+    elementType: shape
+    bounds: [40, 1228, 880, 1]
+    shapeName: rect
+    fill: {type: solid, color: "$hairline"}
+  - elementId: footer-text
+    elementType: text
+    bounds: [40, 1238, 880, 18]
+    content:
+      style: "$small"
+      align: [center, middle]
+      wrap: false
+      text: |
+        <p style="text-align:center">Claire Wangui Mwarari · October 2026 - Data: OCoB Annual CBIRR FY 2024/25 (public). Flags are prompts for further review, not findings of wrongdoing.</p>

@@ -1,0 +1,7 @@
+services:
+  dashboard:
+    build: ./app
+    image: kenya-county-budget-watch:1.0.0
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
