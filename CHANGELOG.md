@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.3 - 2026-12-11
+
+### Repository and deployment
+
+- Removed GitHub Actions automation and its repository-structure references.
+- Removed the broad PDF ignore rule so the validated presentation PDF remains visible to Git.
+- Added the deployed dashboard URL and documented its Streamlit sign-in requirement.
+- Verified internal links, official source URLs, DOI metadata, document structure, notebook syntax, and analytical-output consistency.
+- Corrected the Borkar and Sangve preprint attribution and added the Wang and Wang article DOI.
+- Repaired the proposal table of contents, including missing heading bookmarks and dynamic page references.
+- Corrected document-package validation issues without changing the weekly AI-use disclosures.
+
 ## 1.0.2 - 2026-12-11
 
 ### Streamlit deployment

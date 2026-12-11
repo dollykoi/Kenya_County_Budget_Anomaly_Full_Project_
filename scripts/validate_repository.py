@@ -112,6 +112,8 @@ def main() -> int:
     require(exports.is_dir(), "Missing final presentation exports")
     require(pptx_export.is_file(), "Missing final presentation PowerPoint export")
     require(pdf_export.is_file(), "Missing final presentation PDF export")
+    gitignore = ROOT / ".gitignore"
+    require(gitignore.is_file(), "Missing .gitignore")
     if pptx_export.is_file():
         with zipfile.ZipFile(pptx_export) as package:
             slide_names = [name for name in package.namelist() if re.fullmatch(r"ppt/slides/slide\d+\.xml", name)]

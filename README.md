@@ -12,6 +12,10 @@ A reproducible BSc Data Science and Analytics research project covering fiscal d
 
 ![Kenya County Budget Watch dashboard](docs/assets/dashboard_overview.png)
 
+## Deployed dashboard
+
+[Kenya County Budget Watch](https://kenya-county-budget-watch.streamlit.app/) is the deployed Streamlit application. Its health endpoint is active. Streamlit may request sign-in before displaying the app.
+
 ## Research summary
 
 County budget oversight requires consistent comparison across detailed public financial reports. Manual review can miss unusual combinations of absorption, own-source revenue, arrears, expenditure composition, and budget scale. This project develops a screening system that identifies statistical departures and presents them for professional review.
@@ -69,14 +73,12 @@ Model outputs are **statistical review flags for further professional review**. 
 ├── docs/
 │   ├── assets/                  Dashboard and presentation images
 │   ├── reports/                 Final report, proposal, and pilot report
-│   └── weekly_progress_reports/ Week 1 to Week 14 reports
 ├── notebooks/                   Executed full-project and pilot notebooks
 ├── presentation/
 │   ├── final_presentation/      Editable 29-slide project presentation
 │   └── pilot_poster/            Editable pilot-study poster
 ├── results/                     Final CSV outputs and analysis metadata
 ├── scripts/                     Repository validation utility
-├── .github/workflows/           Automated validation on GitHub
 ├── CITATION.cff                 Citation metadata
 ├── docker-compose.yml           Optional dashboard container setup
 ├── LICENSE                      MIT software licence
@@ -139,13 +141,11 @@ The `results/` directory contains the final predictions, validation metrics, sen
 - [Full project report](docs/reports/Full_Project_Report.docx)
 - [Revised project proposal](docs/reports/Project_Proposal_Revised.docx)
 - [Pilot study report](docs/reports/Pilot_Study_Report.docx)
-- [Weekly progress reports](docs/weekly_progress_reports/)
 - [Final presentation source](presentation/final_presentation/County_Budget_Anomaly_Presentation.pptd)
 - [Final presentation PowerPoint](presentation/final_presentation/exports/County_Budget_Anomaly_Presentation.pptx)
 - [Final presentation PDF](presentation/final_presentation/exports/County_Budget_Anomaly_Presentation.pdf)
 - [Pilot poster](presentation/pilot_poster/pilot_study_poster.kanva.pptd)
 
-The `.pptd` packages include their pages and media folders. Compatible presentation editors can preview, edit, present, and export them. The PowerPoint export preserves the validated 29-slide layout and keeps text, shapes, and tables editable. Generated charts remain chart images.
 
 ## Reproducibility and validation
 
@@ -155,7 +155,7 @@ python scripts/validate_repository.py
 
 The checks cover required files, notebook integrity, notebook error outputs, 141 predictions across 47 counties, 19 consensus review observations, 24 passing extraction audits, 29 final presentation pages, and complete source hashes.
 
-GitHub Actions runs the same checks on pushes and pull requests. The dashboard also performs startup assertions on its bundled data.
+The dashboard also performs startup assertions on its bundled data.
 
 ## Limitations and future research
 
@@ -165,7 +165,7 @@ Future research can add independent financial years, evaluate temporal stability
 
 ## Citation
 
-Citation metadata is provided in `CITATION.cff`. GitHub uses this file to display citation information on the repository page.
+Citation metadata is provided in `CITATION.cff`. 
 
 ## Acknowledgements
 

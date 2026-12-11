@@ -4,6 +4,8 @@ A standalone Streamlit application for the research project:
 
 **Unsupervised Anomaly Detection in Kenyan County Government Budget Expenditure Using Machine Learning**
 
+Deployed application: [Kenya County Budget Watch](https://kenya-county-budget-watch.streamlit.app/). The deployment is active, and Streamlit may request sign-in before displaying the app.
+
 ## Application coverage
 
 - Project overview with objectives, workflow, main findings, and project downloads

@@ -17,8 +17,6 @@ venv/
 # Local data and regenerated outputs
 ocob_full_project/
 full_project_outputs/
-*.pdf
-!docs/**/*.pdf
 
 # Streamlit and runtime files
 .streamlit/secrets.toml
