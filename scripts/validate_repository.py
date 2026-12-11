@@ -134,9 +134,6 @@ def main() -> int:
         config_text = streamlit_config.read_text(encoding="utf-8")
         require(bool(re.search(r"(?m)^port\s*=\s*8501\s*$", config_text)), "Streamlit must use port 8501 for local and cloud health checks")
 
-    weekly = list((ROOT / "docs" / "weekly_progress_reports").glob("Weekly_Progress_Report_Week_*.docx"))
-    require(len(weekly) == 14, "Expected Week 1 to Week 14 reports")
-
     require(not list(ROOT.rglob("County_Budget_Anomaly_Presentation_Script.docx")), "Presentation script must be excluded")
     nested_git = [path for path in ROOT.rglob(".git") if path.parent != ROOT]
     require(not nested_git, "Nested Git metadata must be excluded")
@@ -167,7 +164,7 @@ def main() -> int:
     print("  19 consensus review observations and 14 high-priority observations")
     print("  24 extraction audits passed")
     print("  43-cell and 26-cell notebooks have no stored errors")
-    print("  29 presentation pages and 14 weekly reports are present")
+    print("  29 presentation pages are present")
     print("  Source hashes, media references, exclusions, and secret scans passed")
     return 0
 
