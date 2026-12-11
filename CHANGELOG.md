@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.2 - 2026-12-11
+
+### Streamlit deployment
+
+- Changed the default Streamlit port from 3000 to 8501 so local and Streamlit Cloud health checks use the same endpoint.
+- Kept the Docker container on port 3000 through its explicit command-line override.
+- Added a repository check for the Streamlit port configuration.
+
 ## 1.0.1 - 2026-12-09
 
 ### Repository validation

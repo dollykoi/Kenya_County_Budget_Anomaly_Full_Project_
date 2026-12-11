@@ -9,7 +9,7 @@ font = "sans serif"
 [server]
 headless = true
 address = "0.0.0.0"
-port = 3000
+port = 8501
 enableStaticServing = true
 enableXsrfProtection = true
 

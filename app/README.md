@@ -23,7 +23,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The local service is available at `http://localhost:3000`.
+The local service is available at `http://localhost:8501`. Streamlit Cloud also uses this port for its health check. The Docker configuration explicitly maps the container to port 3000.
 
 ## Container execution
 

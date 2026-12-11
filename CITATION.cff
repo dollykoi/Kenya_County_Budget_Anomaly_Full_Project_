@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: Mwarari
     given-names: Claire Wangui
-date-released: 2026-12-09
-version: 1.0.1
+date-released: 2026-12-11
+version: 1.0.2
 keywords:
   - anomaly detection
   - county governments

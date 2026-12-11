@@ -93,7 +93,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The local service is available at `http://localhost:3000`. It reads precomputed, verified outputs without retraining models or changing research results. Its features and structure are documented in [app/README.md](app/README.md).
+The local service is available at `http://localhost:8501`. It reads precomputed, verified outputs without retraining models or changing research results. Its features and structure are documented in [app/README.md](app/README.md).
 
 ## Container execution
 

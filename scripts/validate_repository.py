@@ -126,6 +126,12 @@ def main() -> int:
             for media_ref in re.findall(r"src: ['\"]?(media/[^'\"\n]+)", page.read_text(encoding="utf-8")):
                 require((package / media_ref).is_file(), f"Missing media reference: {package.name}/{media_ref}")
 
+    streamlit_config = ROOT / "app" / ".streamlit" / "config.toml"
+    require(streamlit_config.is_file(), "Missing Streamlit configuration")
+    if streamlit_config.is_file():
+        config_text = streamlit_config.read_text(encoding="utf-8")
+        require(bool(re.search(r"(?m)^port\s*=\s*8501\s*$", config_text)), "Streamlit must use port 8501 for local and cloud health checks")
+
     weekly = list((ROOT / "docs" / "weekly_progress_reports").glob("Weekly_Progress_Report_Week_*.docx"))
     require(len(weekly) == 14, "Expected Week 1 to Week 14 reports")
 
